@@ -1,0 +1,229 @@
+/* ===========================
+RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ===========================
+BODY
+=========================== */
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:linear-gradient(135deg,#edf2fb,#d7e3fc);
+
+    color:#333;
+
+}
+
+/* ===========================
+CONTENEDOR
+=========================== */
+
+.contenedor{
+
+    width:95%;
+
+    max-width:1300px;
+
+    margin:40px auto;
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+/* ===========================
+ENCABEZADO
+=========================== */
+
+.encabezado{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+    flex-wrap:wrap;
+
+}
+
+.encabezado h2{
+
+    color:#1d3557;
+
+    font-size:30px;
+
+}
+
+.encabezado p{
+
+    background:#457b9d;
+
+    color:white;
+
+    padding:8px 18px;
+
+    border-radius:20px;
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+RESPONSIVE TABLE
+=========================== */
+
+.tabla-responsive{
+
+    overflow-x:auto;
+
+}
+
+/* ===========================
+TABLA
+=========================== */
+
+.tabla-videojuegos{
+
+    width:100%;
+
+    min-width:950px;
+
+    border-collapse:collapse;
+
+}
+
+.tabla-videojuegos thead{
+
+    background:#457b9d;
+
+    color:white;
+
+}
+
+.tabla-videojuegos th{
+
+    padding:16px;
+
+    text-align:left;
+
+}
+
+.tabla-videojuegos td{
+
+    padding:16px;
+
+    border-bottom:1px solid #ececec;
+
+}
+
+.tabla-videojuegos tbody tr{
+
+    transition:.3s;
+
+}
+
+.tabla-videojuegos tbody tr:hover{
+
+    background:#f1f7ff;
+
+}
+
+/* ===========================
+ETIQUETAS
+=========================== */
+
+.disponible{
+
+    background:#d8f3dc;
+
+    color:#1b4332;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-weight:bold;
+
+}
+
+.agotado{
+
+    background:#ffd6d6;
+
+    color:#9d0208;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+PROGRESS
+=========================== */
+
+progress{
+
+    width:120px;
+
+    height:18px;
+
+    margin-right:10px;
+
+}
+
+.porcentaje{
+
+    font-weight:bold;
+
+    color:#1d3557;
+
+}
+
+/* ===========================
+RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+    .contenedor{
+
+        padding:15px;
+
+    }
+
+    .encabezado{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:10px;
+
+    }
+
+    .encabezado h2{
+
+        font-size:24px;
+
+    }
+
+}
